@@ -1,7 +1,7 @@
 {
- "versao": "2.2.0",
+ "versao": "2.3.0",
  "motor": "2.2.0",
- "pacote": "estante-2.2.0.pacote",
- "tamanho": 2229759,
- "sha256": "a8899d11647d5b77f376a3f6d1fa9dbaaa0df57dc39a5b025200be3cfa7619a9"
+ "pacote": "estante-2.3.0.pacote",
+ "tamanho": 2233042,
+ "sha256": "e51b168647828314923b202207e954742f03de21ac02342b1da38b7138320bcf"
 }
